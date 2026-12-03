@@ -18,5 +18,10 @@ The Notion memory "Meeting prep and people research" has the same rules.
 ## After meetings
 - Add family details, life events and promises to the person's page in People & Follow-Ups.
 
+## Scheduling
+- Book every appointment for a full hour.
+- Spread appointments out. Don't stack several calls on the same night, because Mike may be taking them late at night from overseas.
+- When moving or setting a time, tell the person the time ("I'll put you in for Monday the 14th at 10"). Don't ask whether it works. They'll say if it doesn't.
+
 ## Tokens
 - Be thorough for real meetings, but keep searches lean.
