@@ -21,7 +21,7 @@ The Notion memory "Meeting prep and people research" has the same rules.
 ## Scheduling
 - Book every appointment for a full hour.
 - Spread appointments out. Don't stack several calls on the same night, because Mike may be taking them late at night from overseas.
-- When moving or setting a time, tell the person the time ("I'll put you in for Monday the 14th at 10"). Don't ask whether it works. They'll say if it doesn't.
+- When moving or setting a time, tell the person the time ("I'll put you in for Monday the 14th at 10"). Don't ask whether it works. End with a line like "If there's a better time, just let me know."
 
 ## Tokens
 - Be thorough for real meetings, but keep searches lean.
